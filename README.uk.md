@@ -1,7 +1,7 @@
-<!-- translation-of: README.md sha256: d9a6e053ed87 -->
+<!-- translation-of: README.md sha256: de38b256d109 -->
 # argumaxima-arch
 
-[English](README.md) · [Русский](README.ru.md) · **Українська**
+[English](README.md) · **Українська** · [русский](README.ru.md)
 
 AI-обв'язка (harness) ArguMaxima: оркестратор і автономні модулі для моєї роботи й навчання в CV/ML. Зібрана в [ArchMaxima](https://github.com/becesha/ArchMaxima) і входить до її бібліотеки; працює сама по собі.
 

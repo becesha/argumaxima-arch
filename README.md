@@ -1,6 +1,6 @@
 # argumaxima-arch
 
-**English** · [Русский](README.ru.md) · [Українська](README.uk.md)
+**English** · [Українська](README.uk.md) · [русский](README.ru.md)
 
 The AI harness of ArguMaxima: an orchestrator and autonomous modules for my CV/ML work and learning. Built with [ArchMaxima](https://github.com/becesha/ArchMaxima) and part of its library; works on its own.
 
