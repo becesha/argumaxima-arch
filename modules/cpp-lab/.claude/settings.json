@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "additionalDirectories": [
+      "../../project/modules/cpp-lab"
+    ],
+    "allow": [
+      "Bash(git -C ../../project add *)",
+      "Bash(git -C ../../project status*)",
+      "Bash(git -C ../../project diff*)",
+      "Bash(git -C ../../project log*)",
+      "Bash(command -v *)",
+      "Bash(g++ *)",
+      "Bash(c++ *)",
+      "Bash(cmake *)",
+      "Bash(ctest *)",
+      "Bash(ninja *)",
+      "Bash(clang-tidy *)",
+      "Bash(clang-format *)",
+      "Bash(cppcheck *)"
+    ],
+    "deny": [
+      "Bash(sudo *)",
+      "Bash(podman *)",
+      "Bash(distrobox *)",
+      "Bash(git push*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(git checkout -- *)",
+      "Bash(git checkout .)",
+      "Bash(git stash drop*)",
+      "Bash(git stash clear*)",
+      "Bash(git -C ../../project push*)",
+      "Bash(git -C ../../project reset --hard*)",
+      "Bash(git -C ../../project clean *)",
+      "Bash(git -C ../../project checkout -- *)",
+      "Bash(git -C ../../project checkout .)",
+      "Bash(git -C ../../project stash drop*)",
+      "Bash(git -C ../../project stash clear*)",
+      "Bash(git -C ../.. push*)",
+      "Bash(git -C ../.. reset --hard*)",
+      "Bash(git -C ../.. clean *)",
+      "Bash(git -C ../.. checkout -- *)",
+      "Bash(git -C ../.. checkout .)",
+      "Bash(git -C ../.. stash drop*)",
+      "Bash(git -C ../.. stash clear*)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/.claude/**)",
+      "Edit(/project-seed/**)",
+      "Edit(//**/*.ipynb)",
+      "Bash(nix profile install*)",
+      "Bash(nix-env *)",
+      "Bash(nixos-rebuild *)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git tag *)",
+      "Bash(git restore *)",
+      "Bash(git -C ../../project commit *)",
+      "Bash(git -C ../../project tag *)",
+      "Bash(git -C ../../project restore *)",
+      "Bash(git -C ../.. commit *)",
+      "Bash(git -C ../.. tag *)",
+      "Bash(git -C ../.. restore *)",
+      "Bash(pip install *)",
+      "Bash(uv add *)",
+      "Bash(uv pip install *)",
+      "WebFetch",
+      "Bash(arduino-app-cli *)",
+      "Bash(arduino-cli upload*)",
+      "Bash(arduino-flasher-cli *)",
+      "Bash(ssh *)",
+      "Bash(scp *)",
+      "Bash(arduino-cli burn-bootloader*)",
+      "Bash(adb *)",
+      "Bash(west flash*)",
+      "Bash(dfu-util *)",
+      "Bash(openocd *)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyWrite": [
+        "./CLAUDE.md",
+        "./project-seed",
+        "./.claude"
+      ]
+    }
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/../../.claude/hooks/devshell-env.sh\" \"$CLAUDE_PROJECT_DIR/../../project/modules/cpp-lab\"",
+            "timeout": 180
+          }
+        ]
+      }
+    ]
+  }
+}

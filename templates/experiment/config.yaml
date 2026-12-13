@@ -1,0 +1,27 @@
+# EXP-NNN config. Every value the result depends on lives here; code reads only this file.
+# One change at a time against the parent: name it.
+experiment: EXP-NNN
+changed_vs_parent: none        # e.g. "augmentation: flip -> flip+rotate"
+seeds: [0, 1]
+data:
+  card: data/<dataset>/CARD.md
+  manifest_sha256: "<hash of the manifest file>"
+  split_rule: by_session
+model:
+  name: <architecture>
+  weights: <source url or "scratch">
+  weights_sha256: "<hash or n/a>"
+train:
+  epochs: 0
+  batch_size: 0
+  lr: 0.0
+  optimizer: <name>
+  augmentations: []
+eval:
+  metrics: []
+  segments: []
+determinism:
+  use_deterministic_algorithms: true
+  warn_only: false              # paper: must be false; true only warns on nondeterministic ops
+  cudnn_benchmark: false
+  cublas_workspace_config: ":4096:8"

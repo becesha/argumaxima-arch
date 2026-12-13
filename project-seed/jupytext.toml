@@ -1,0 +1,2 @@
+# Pair every notebook with a .py in the percent format (`docs/design.md`, Notebooks).
+formats = "ipynb,py:percent"

@@ -1,0 +1,4 @@
+# Data manifest (`docs/environment.md`): one "sha256  path" line per file, sorted. Layer: host.
+# Write:  cd data/<dataset> && find . -type f ! -name MANIFEST.sha256 -print0 | sort -z | xargs -0 sha256sum > MANIFEST.sha256
+# Check:  cd data/<dataset> && sha256sum --check --quiet MANIFEST.sha256
+# Version of the dataset = sha256 of the manifest:  sha256sum MANIFEST.sha256 | cut -c1-16

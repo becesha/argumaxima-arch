@@ -1,0 +1,43 @@
+# Private by structure (`docs/design.md`, Personal first; threat H1). The .gitignore of git 2,
+# the project repository (argumaxima decision 0001, threat O11).
+data/
+outbox/
+transcripts/
+docs/profile.md
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+.env.*
+*.pem
+*.key
+secrets/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Project data, outputs and weights: never in git 2 (cv-core T1, T14; argumaxima O11).
+# Datasets live outside the repository; their cards and hashes are tracked.
+runs/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.ckpt
+*.bin
+*.h5
+
+# Stubs the Claude Code sandbox mounts over protected names inside a writable
+# folder; git cannot add them (measurement M1b, 2026-12-06). They never exist on the host.
+.mcp.json
+.gitmodules
+.gitconfig
+.bashrc
+.bash_profile
+.profile
+.zshrc
+.zprofile
+.ripgreprc
+.idea/
+.vscode/

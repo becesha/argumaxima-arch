@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//ABSOLUTE/PATH/TO/YOUR/WIKI/**)",
+      "Read(//ABSOLUTE/PATH/TO/ArguMaxima/CLAUDE.local.md)",
+      "Read(//ABSOLUTE/PATH/TO/ArguMaxima/project/docs/**)",
+      "Read(//ABSOLUTE/PATH/TO/ArguMaxima/project/modules/*/docs/**)"
+    ],
+    "deny": [
+      "Edit(//ABSOLUTE/PATH/TO/YOUR/WIKI/**)"
+    ]
+  },
+  "sandbox": {
+    "filesystem": {
+      "allowWrite": [
+        "/ABSOLUTE/PATH/TO/ArguMaxima/project/.git"
+      ]
+    }
+  }
+}

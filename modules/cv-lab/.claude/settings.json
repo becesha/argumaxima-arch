@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "additionalDirectories": [
+      "../../project/modules/cv-lab"
+    ],
+    "allow": [
+      "Bash(git -C ../../project add *)",
+      "Bash(git -C ../../project status*)",
+      "Bash(git -C ../../project diff*)",
+      "Bash(git -C ../../project log*)"
+    ],
+    "deny": [
+      "Bash(sudo *)",
+      "Bash(podman *)",
+      "Bash(distrobox *)",
+      "Bash(git push*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(git checkout -- *)",
+      "Bash(git checkout .)",
+      "Bash(git stash drop*)",
+      "Bash(git stash clear*)",
+      "Bash(git -C ../../project push*)",
+      "Bash(git -C ../../project reset --hard*)",
+      "Bash(git -C ../../project clean *)",
+      "Bash(git -C ../../project checkout -- *)",
+      "Bash(git -C ../../project checkout .)",
+      "Bash(git -C ../../project stash drop*)",
+      "Bash(git -C ../../project stash clear*)",
+      "Bash(git -C ../.. push*)",
+      "Bash(git -C ../.. reset --hard*)",
+      "Bash(git -C ../.. clean *)",
+      "Bash(git -C ../.. checkout -- *)",
+      "Bash(git -C ../.. checkout .)",
+      "Bash(git -C ../.. stash drop*)",
+      "Bash(git -C ../.. stash clear*)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/.claude/**)",
+      "Edit(/project-seed/**)",
+      "Edit(//**/*.ipynb)"
+    ],
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git tag *)",
+      "Bash(git restore *)",
+      "Bash(git -C ../../project commit *)",
+      "Bash(git -C ../../project tag *)",
+      "Bash(git -C ../../project restore *)",
+      "Bash(git -C ../.. commit *)",
+      "Bash(git -C ../.. tag *)",
+      "Bash(git -C ../.. restore *)",
+      "Bash(pip install *)",
+      "Bash(uv add *)",
+      "Bash(uv pip install *)",
+      "WebFetch"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/../../.claude/hooks/notebook-guard.py\"",
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyWrite": [
+        "./CLAUDE.md",
+        "./project-seed",
+        "./.claude"
+      ]
+    }
+  }
+}

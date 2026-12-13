@@ -1,0 +1,10 @@
+# Notebooks and records (`docs/design.md`, Notebooks and Records), paths for the
+# project repository: notebooks live in modules/<id>/experiments/.
+# Long experiment notebooks: outputs stripped in git, kept on disk.
+modules/*/experiments/**/*_experiments.ipynb filter=nbstripout
+*.ipynb diff=ipynb
+#
+# The filter lives in git config, not in this file. Without it git silently
+# commits the notebook as is. Once per clone, layer: container cvpro, in project/:
+#   nbstripout --install --attributes .gitattributes
+#   git config filter.nbstripout.required true    # fail instead of skipping

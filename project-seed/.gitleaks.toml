@@ -1,0 +1,6 @@
+# Secrets scanner config for the hub (gitleaks 8.x).
+# Uses the built-in rule set; add hub-specific rules or allowlists below.
+title = "Architecture gitleaks config"
+
+[extend]
+useDefault = true

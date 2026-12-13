@@ -1,0 +1,19 @@
+# secrets: never tracked (gitleaks only catches recognisable keys)
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+.claude/settings.local.json
+.claude/settings.local.json.bak*
+**/.cc-writes
+CLAUDE.local.md
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.swp
+
+# workspace layout (hub ADR 0007): the project is its own repository
+/project/
