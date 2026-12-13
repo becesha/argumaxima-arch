@@ -106,6 +106,8 @@ Modules are the cheap daily tier and work alone; the orchestrator is the expensi
 | `docs/acceptance.md`, `check.sh` | criteria and the script that checks them |
 | `docs/log.md`, `docs/dead-ends.md` | measurements; what did not work |
 
+Some records name files of my private hub and project (`data/...`, `library/cv-core`, `project/...`): you see the names, not the files.
+
 ## How to use it
 
 1. Clone this repository as your `ArguMaxima/` folder and the project inside it (layer: host):
@@ -136,4 +138,4 @@ git merge v2.1.5
 
 ## Status
 
-v2.1, 2026-12-12: the module `cpp-lab`, C++ for the edge board (`docs/cpp-lab-brief.md`). v2, 2026-12-07: the core (cv-core) is merged into this repository; shared skills and the hook live once at the root; the orchestrator layer is two files; secret denies moved to user settings; one Russian mirror. Earlier versions are kept in my private repository; `docs/design.md` records every decision and what it replaced. The public history starts at v2.1.4.
+v2.1, 2026-12-12: the module `cpp-lab`, C++ for the edge board (`docs/cpp-lab-brief.md`). v2, 2026-12-07: the core (cv-core) is merged into this repository; shared skills and the hook live once at the root; the orchestrator layer is two files; secret denies moved to user settings; the README in Russian only (in this public copy: Ukrainian and Russian). Earlier versions are kept in my private repository; `docs/design.md` records every decision and what it replaced. The public history starts at v2.1.4.

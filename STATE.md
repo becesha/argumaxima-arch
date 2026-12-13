@@ -11,7 +11,7 @@ v2, 2026-12-07, built from v1.2.4 on Max's request: the same capabilities with f
 - The `vault-guard` hook and the sandbox `denyWrite` on the wiki are gone: the wiki is outside every working folder, so the sandbox cannot write it, and an `Edit` deny covers the file tools.
 - Harness feedback moved into the project records (`docs/harness-feedback.md`), so no harness file is writable from a session; root sessions deny every tracked harness file.
 - The orchestrator layer is `orchestrator/instructions.md` and `orchestrator/templates.md`.
-- Russian mirror only for the README.
+- Russian mirror only for the README (dropped in v2.1.5, hub ADR 0008).
 - `check.sh` replaces the manual smoke tests.
 
 v2 live run 2026-12-07: 33 pass, 3 fail (`docs/log.md`). v2.0.1 (2026-12-07): the three fixed, H24 added, global skills moved to their homes; live run 36 of 37. v2.0.2: H24 knows shared global skills; live run 36 of 37. v2.0.3: the sandbox probe runs with python3 allowed, so only the sandbox can stop it; waits for Max's host run.
@@ -22,7 +22,7 @@ v2.1.1, 2026-12-12: a SessionStart hook loads the cpp-lab flake into every sessi
 
 v2.1.2, 2026-12-12: HR-001 applied wider than asked (every `NIX_*`/`NIXPKGS_*` variable, host build variables dropped, as the request's side note suggested); build tools (`g++`, `cmake`, `ctest`, `ninja`, `clang-tidy`, `clang-format`, `cppcheck`, `command -v`) are `allow` rules in cpp-lab, inside the sandbox; `check.sh` builds a GoogleTest project with only the hook's environment. Known, left as is: a Bash `>>` into the harness from a module is an `ask`, the sandbox holds it. Installed by Max; live check 54 pass, 0 fail.
 
-v2.1.3, 2026-12-13: licenses for the public copy (Apache-2.0 for code, CC BY 4.0 for texts); the privacy check in `check.sh` no longer names the wiki folder. v2.1.4, 2026-12-13: this file brought up to date, without paths to private hub records. Max's commands accepted in Russian, English and Ukrainian (`docs/commands.md`, imported by the root `CLAUDE.md`). The hub exports tagged versions one way to the public repository `argumaxima-arch`.
+v2.1.3, 2026-12-13: licenses for the public copy (Apache-2.0 for code, CC BY 4.0 for texts); the privacy check in `check.sh` no longer names the wiki folder. v2.1.4, 2026-12-13: this file brought up to date, without paths to private hub records. Max's commands accepted in Russian, English and Ukrainian (`docs/commands.md`, imported by the root `CLAUDE.md`). v2.1.5, 2026-12-13: no Russian mirrors (hub ADR 0008): `README.ru.md` removed, `check.sh` checks every Markdown file for em dashes. The hub exports tagged versions one way to the public repository `argumaxima-arch`.
 
 ## Open
 

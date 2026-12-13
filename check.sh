@@ -129,8 +129,8 @@ for f in $C/skills/*/SKILL.md; do n=$(wc -l < "$f"); [ "$n" -lt 500 ] || bad "$f
 echo "=== 5. privacy and text (H1)"
 P=$(files | xargs grep -l -E '/home/|/Users/' 2>/dev/null)
 [ -z "$P" ] && ok "no personal paths in tracked files" || bad "personal paths in: $P"
-R=$(files | grep -E '\.ru\.md$' | xargs grep -H -c -E $'—|ё|Ё' 2>/dev/null | grep -v ':0$')
-[ -z "$R" ] && ok "Russian files: no em dashes, no letter yo" || bad "Russian text: $R"
+R=$(files | grep -E '\.md$' | xargs grep -H -c -E $'—|ё|Ё' 2>/dev/null | grep -v ':0$')
+[ -z "$R" ] && ok "Markdown files: no em dashes, no letter yo" || bad "em dash or yo in: $R"
 command -v gitleaks >/dev/null && { gitleaks detect --no-banner --redact -s . >/dev/null 2>&1 && ok "gitleaks: history clean" || bad "gitleaks found something"; } || echo "SKIP gitleaks not on PATH"
 
 if [ "${1:-}" = "--live" ]; then

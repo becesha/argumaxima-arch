@@ -50,7 +50,7 @@ Checked rule by rule against `git show v1.2.4:<file>` on 2026-12-07. Nothing was
 | `docs/staging/`, harness `docs/feedback.md` | `docs/harness-feedback.md` in the records |
 | `vault-guard` hook, wiki `denyWrite` | dropped: the sandbox never makes the wiki writable, plus the `Edit` deny (H5) |
 | secret-file read denies in every settings file | Max's user settings (`docs/user-settings.json`) |
-| Russian mirrors of every file, `GLOSSARY.md` | the README mirror only; the glossary stays in the hub |
+| Russian mirrors of every file, `GLOSSARY.md` | v2: the README mirror only; v2.1.5: no mirrors (hub ADR 0008); the glossary stays in the hub |
 | smoke checks S1 to S7, check scripts per version | `check.sh` |
 
 ## Considered, not taken
