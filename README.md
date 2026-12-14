@@ -125,7 +125,7 @@ Some records name files of my private hub and project (`data/...`, `library/cv-c
 5. Run `./check.sh --live` and keep its output in `docs/log.md`.
 6. Create a Claude project, paste `orchestrator/instructions.md` into its instructions and connect this folder for local threads.
 
-Daily work: `claude` in `modules/<id>/`. In the desktop app: Code tab, Local (not a worktree, not cloud: both lack `project/`), folder `modules/<id>/`. For `cpp-lab`, a session hook loads the toolchain from the module's Nix flake (since v2.1.1); by hand in a terminal: `nix develop ../../project/modules/cpp-lab`. Never start Claude Code in `project/`: settings and hooks would not load there.
+Daily work: `claude` in `modules/<id>/`. In the desktop app: Code tab, Local (not a worktree, not cloud: both lack `project/`), folder `modules/<id>/`. For `cpp-lab`, a session hook loads the toolchain from the module's Nix flake; by hand in a terminal: `nix develop ../../project/modules/cpp-lab`. Never start Claude Code in `project/`: settings and hooks would not load there.
 
 Upgrade from a tag; `project/` is not touched:
 

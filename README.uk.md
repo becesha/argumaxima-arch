@@ -1,4 +1,4 @@
-<!-- translation-of: README.md sha256: c3ebc0e7dfdb -->
+<!-- translation-of: README.md sha256: c29854fce87a -->
 # argumaxima-arch
 
 [English](README.md) · **Українська** · [русский](README.ru.md)
@@ -126,7 +126,7 @@ flowchart TB
 5. Запусти `./check.sh --live` і збережи вивід у `docs/log.md`.
 6. Створи проєкт Claude, встав `orchestrator/instructions.md` в його інструкції й підключи цю папку для локальних тредів.
 
-Щоденна робота: `claude` у `modules/<id>/`. У desktop: вкладка Code, режим Local (не worktree і не хмара: там немає `project/`), папка `modules/<id>/`. Для `cpp-lab` хук сесії сам завантажує тулчейн із Nix-flake модуля (з v2.1.1); вручну в терміналі: `nix develop ../../project/modules/cpp-lab`. Ніколи не запускай Claude Code у `project/`: там не завантажаться налаштування й хуки.
+Щоденна робота: `claude` у `modules/<id>/`. У desktop: вкладка Code, режим Local (не worktree і не хмара: там немає `project/`), папка `modules/<id>/`. Для `cpp-lab` хук сесії сам завантажує тулчейн із Nix-flake модуля; вручну в терміналі: `nix develop ../../project/modules/cpp-lab`. Ніколи не запускай Claude Code у `project/`: там не завантажаться налаштування й хуки.
 
 Оновлення з тегу; `project/` не чіпається:
 

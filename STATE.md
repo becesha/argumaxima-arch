@@ -1,6 +1,6 @@
 # State of the harness
 
-The development of this harness: version, what is open, what is next. Written by the architect while building a version; rewritten whole. The state of the project lives in `project/STATE.md`. Last update: 2026-12-13.
+The development of this harness: version, what is open, what is next. Written by the architect while building a version; rewritten whole. The state of the project lives in `project/STATE.md`. Last update: 2026-12-13 (v2.1.6).
 
 ## Where we are
 
@@ -23,6 +23,8 @@ v2.1.1, 2026-12-12: a SessionStart hook loads the cpp-lab flake into every sessi
 v2.1.2, 2026-12-12: HR-001 applied wider than asked (every `NIX_*`/`NIXPKGS_*` variable, host build variables dropped, as the request's side note suggested); build tools (`g++`, `cmake`, `ctest`, `ninja`, `clang-tidy`, `clang-format`, `cppcheck`, `command -v`) are `allow` rules in cpp-lab, inside the sandbox; `check.sh` builds a GoogleTest project with only the hook's environment. Known, left as is: a Bash `>>` into the harness from a module is an `ask`, the sandbox holds it. Installed by Max; live check 54 pass, 0 fail.
 
 v2.1.3, 2026-12-13: licenses for the public copy (Apache-2.0 for code, CC BY 4.0 for texts); the privacy check in `check.sh` no longer names the wiki folder. v2.1.4, 2026-12-13: this file brought up to date, without paths to private hub records. Max's commands accepted in Russian, English and Ukrainian (`docs/commands.md`, imported by the root `CLAUDE.md`). v2.1.5, 2026-12-13: no Russian mirrors (hub ADR 0008): `README.ru.md` removed, `check.sh` checks every Markdown file for em dashes. The hub exports tagged versions one way to the public repository `argumaxima-arch`.
+
+v2.1.6, 2026-12-13: HR-002. In cpp-lab Max works in a distrobox ubuntu:24.04 container set up like `cvpro` (`<CPPBOX>` in `CLAUDE.local.md`), installs tools there himself and follows course steps as written; Claude keeps the Nix shell for its checks; a library may also come from `REC/third_party/<name>` at a tag. The route of an unsandboxed `podman exec` from the session was measured and dropped (`docs/cpp-lab-brief.md`).
 
 ## Open
 
